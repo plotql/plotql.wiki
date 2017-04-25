@@ -1,1 +1,1 @@
-Welcome to the plotql wiki! Plotql is a javascript library. It includes a mongodb query language, a socket layer transport for syncing data across clients and single call to any node server.
+Welcome to the PlotQL wiki! PlotQL is a javascript library. It a query language for MongoDB, a socket layer transport for syncing data across clients, and is easily added as a wrapper to a node server.
